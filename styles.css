@@ -423,6 +423,32 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .back-link:hover { color: var(--amber); }
 
+/* ===== 3D (Three.js) ===== */
+.hero3d-canvas { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.hero3d-canvas canvas { width: 100%; height: 100%; display: block; }
+
+.galeria3d { position: relative; height: 0; overflow: hidden; cursor: grab; touch-action: pan-y; }
+.galeria3d:not([aria-hidden]) { height: 420px; margin-bottom: 0.75rem; }
+.galeria3d:active { cursor: grabbing; }
+.galeria3d canvas { width: 100%; height: 100%; display: block; }
+.galeria3d-caption {
+  display: none; text-align: center; color: var(--text-muted);
+  font-size: 0.9rem; letter-spacing: 0.06em; min-height: 1.4em; margin-bottom: 2rem;
+}
+.galeria3d:not([aria-hidden]) + .galeria3d-caption { display: block; }
+@media (max-width: 768px) { .galeria3d:not([aria-hidden]) { height: 300px; } }
+
+.edificio3d-sub { text-align: center; color: var(--text-muted); max-width: 520px; margin: -1.5rem auto 2rem; font-size: 0.95rem; }
+.edificio3d {
+  position: relative; max-width: 900px; margin: 0 auto; aspect-ratio: 16/10;
+  border: 1px solid var(--border); border-radius: 4px; overflow: hidden; background: var(--surface);
+}
+.edificio3d-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.85; }
+.edificio3d-btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; }
+.edificio3d.is-3d .edificio3d-poster, .edificio3d.is-3d .edificio3d-btn { display: none; }
+.edificio3d canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+@media (max-width: 768px) { .edificio3d { aspect-ratio: 4/3; } }
+
 /* ===== REDUCED MOTION ===== */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

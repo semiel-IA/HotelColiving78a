@@ -7,6 +7,8 @@
   <meta name="description" content="Hotel Coliving 78A en Laureles, Medellín. Habitaciones premium, zonas comunes y comunidad coliving.">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script type="importmap">{"imports":{"three":"./js/vendor/three.module.min.js","three/addons/":"./js/vendor/addons/"}}</script>
+  <script type="module" src="js/main3d.js"></script>
 </head>
 <body>
 
@@ -39,6 +41,7 @@
 <!-- HERO -->
 <header id="inicio" class="hero">
   <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero3d-canvas" id="hero3d" aria-hidden="true"></div>
   <div class="hero-content anim">
     <h1 class="anim anim-d1">Hotel Coliving 78A</h1>
     <p class="subtitle anim anim-d2">Bienvenido a Hotel Coliving 78A. Tu espacio ideal para vivir, trabajar y disfrutar en Medellín. Ofrecemos una experiencia única que combina la comodidad de un hotel con la comunidad de un coliving.</p>
@@ -50,6 +53,8 @@
 <section id="habitaciones" class="section">
   <p class="section-label">ALOJAMIENTO</p>
   <h2 class="section-title">Nuestras Habitaciones</h2>
+  <div class="galeria3d" id="galeria3d" aria-hidden="true"></div>
+  <p class="galeria3d-caption" id="galeria3dCaption" aria-live="polite"></p>
   <div class="room-grid" id="roomGrid"></div>
 </section>
 
@@ -97,6 +102,17 @@
       <h3>Gastronomía</h3>
       <p>Acceso a cocina equipada y opciones de alimentación de calidad cerca del hotel.</p>
     </div>
+  </div>
+</section>
+
+<!-- EL EDIFICIO 3D -->
+<section id="edificio-seccion" class="section">
+  <p class="section-label">NUESTRA CASA</p>
+  <h2 class="section-title">El Edificio en 3D</h2>
+  <p class="edificio3d-sub">Explora la fachada real de nuestra sede en Laureles: arrastra para girar y usa la rueda o pellizca para acercar.</p>
+  <div class="edificio3d" id="edificio3d">
+    <img class="edificio3d-poster" id="edificio3dPoster" src="images/exterior/frente.jpg" alt="Fachada del Hotel Coliving 78A" loading="lazy" decoding="async">
+    <button class="btn btn-fill edificio3d-btn" id="edificio3dBtn">VER EN 3D</button>
   </div>
 </section>
 
