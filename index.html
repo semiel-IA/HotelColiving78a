@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel Coliving 78A — Medellín</title>
+  <meta name="description" content="Hotel Coliving 78A en Laureles, Medellín. Habitaciones premium, zonas comunes y comunidad coliving.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<a class="skip-link" href="#habitaciones">Saltar al contenido principal</a>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="#inicio" class="nav-brand">Hotel Coliving 78A</a>
+  <div class="nav-center">
+    <a href="#inicio">INICIO</a>
+    <a href="#habitaciones">HABITACIONES</a>
+    <a href="#servicios">SERVICIOS</a>
+    <a href="#contacto">CONTACTO</a>
+  </div>
+  <div class="nav-right">
+    <a href="https://wa.me/573136346987" target="_blank" rel="noopener" class="btn-reserve">RESERVAR AHORA</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" onclick="closeMobile()">INICIO</a>
+  <a href="#habitaciones" onclick="closeMobile()">HABITACIONES</a>
+  <a href="#servicios" onclick="closeMobile()">SERVICIOS</a>
+  <a href="#contacto" onclick="closeMobile()">CONTACTO</a>
+  <a href="https://wa.me/573136346987" target="_blank" rel="noopener" class="btn btn-fill">RESERVAR AHORA</a>
+</div>
+
+<!-- HERO -->
+<header id="inicio" class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-content anim">
+    <h1 class="anim anim-d1">Hotel Coliving 78A</h1>
+    <p class="subtitle anim anim-d2">Bienvenido a Hotel Coliving 78A. Tu espacio ideal para vivir, trabajar y disfrutar en Medellín. Ofrecemos una experiencia única que combina la comodidad de un hotel con la comunidad de un coliving.</p>
+    <a href="#habitaciones" class="btn btn-outline anim anim-d3">EXPLORAR HABITACIONES</a>
+  </div>
+</header>
+
+<!-- HABITACIONES -->
+<section id="habitaciones" class="section">
+  <p class="section-label">ALOJAMIENTO</p>
+  <h2 class="section-title">Nuestras Habitaciones</h2>
+  <div class="room-grid" id="roomGrid"></div>
+</section>
+
+<!-- ZONAS COMUNES -->
+<section class="carousel-section">
+  <div class="carousel-header">
+    <p class="section-label">INSTALACIONES</p>
+    <h2 class="section-title">Zonas Comunes</h2>
+  </div>
+  <div class="carousel-track" id="carouselTrack">
+    <div class="carousel-item"><img src="images/zonas comunes/hamaca.jpg" alt="Hamaca" loading="lazy" decoding="async"></div>
+    <div class="carousel-item"><img src="images/zonas comunes/lobbyangulo2.jpg" alt="Lobby ángulo 2" loading="lazy" decoding="async"></div>
+    <div class="carousel-item"><img src="images/zonas comunes/lobbyangulo3.jpg" alt="Lobby ángulo 3" loading="lazy" decoding="async"></div>
+    <div class="carousel-item"><img src="images/zonas comunes/lobbyangulo4.jpg" alt="Lobby ángulo 4" loading="lazy" decoding="async"></div>
+    <div class="carousel-item"><img src="images/zonas comunes/hamaca.jpg" alt="Hamaca" loading="lazy" decoding="async"></div>
+    <div class="carousel-item"><img src="images/zonas comunes/lobbyangulo2.jpg" alt="Lobby ángulo 2" loading="lazy" decoding="async"></div>
+    <div class="carousel-item"><img src="images/zonas comunes/lobbyangulo3.jpg" alt="Lobby ángulo 3" loading="lazy" decoding="async"></div>
+    <div class="carousel-item"><img src="images/zonas comunes/lobbyangulo4.jpg" alt="Lobby ángulo 4" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" aria-label="Cerrar imagen">&times;</button>
+  <img src="" alt="Imagen ampliada" id="lightboxImg">
+</div>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="section">
+  <p class="section-label">EXPERIENCIA</p>
+  <h2 class="section-title">Nuestros Servicios</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="icon"><i class="fas fa-broom" aria-hidden="true"></i></div>
+      <h3>Limpieza Diaria</h3>
+      <p>Mantenemos tu espacio impecable para que solo te preocupes por disfrutar tu estadía.</p>
+    </div>
+    <div class="service-card">
+      <div class="icon"><i class="fas fa-bell-concierge" aria-hidden="true"></i></div>
+      <h3>Recepción 24/7</h3>
+      <p>Estamos disponibles en todo momento para atender tus necesidades y recomendaciones.</p>
+    </div>
+    <div class="service-card">
+      <div class="icon"><i class="fas fa-utensils" aria-hidden="true"></i></div>
+      <h3>Gastronomía</h3>
+      <p>Acceso a cocina equipada y opciones de alimentación de calidad cerca del hotel.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COMODIDADES -->
+<section class="amenities-section">
+  <div class="amenities-inner">
+    <h2 class="section-title">Todo lo que incluye tu estadía</h2>
+    <p class="subtitle">Detallamos cada comodidad para enriquecer tu experiencia.</p>
+    <div class="amenities-row">
+      <div class="amenity-item"><i class="fas fa-wifi"></i><span>Wi-Fi Gratis</span></div>
+      <div class="amenity-item"><i class="fas fa-car"></i><span>Estacionamiento</span></div>
+      <div class="amenity-item"><i class="fas fa-snowflake"></i><span>Aire Acondicionado</span></div>
+      <div class="amenity-item"><i class="fas fa-building"></i><span>Balcón</span></div>
+      <div class="amenity-item"><i class="fas fa-mug-hot"></i><span>Café Premium</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEÑAS -->
+<section id="reseñas" class="section">
+  <p class="section-label">OPINIONES</p>
+  <h2 class="section-title">Lo que dicen nuestros huéspedes</h2>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p>"Una experiencia inigualable. El diseño es espectacular y el ambiente del coliving me permitió conocer gente increíble. Definitivamente volveré."</p>
+      <span class="review-author">— ANDREA M.</span>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p>"Las habitaciones son súper cómodas y la conexión a internet nunca falló, lo cual fue clave para mi trabajo remoto. El personal es muy atento."</p>
+      <span class="review-author">— CARLOS P.</span>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★<span class="dim">★</span></div>
+      <p>"Me encantó la ubicación y el estilo de la decoración. Los espacios comunes son muy acogedores. Un lugar muy recomendable para estadías largas."</p>
+      <span class="review-author">— LUISA R.</span>
+    </div>
+  </div>
+  <div style="text-align:center;">
+    <button class="btn btn-outline" id="toggleReviewBtn">AÑADIR RESEÑA</button>
+  </div>
+  <div class="review-form-wrap" id="reviewFormWrap">
+    <h3>TU RESEÑA</h3>
+    <p class="form-sub">COMPLETA EL FORMULARIO Y PULSA PUBLICAR.</p>
+    <form id="reviewForm" autocomplete="on">
+      <label for="reviewName">NOMBRE O ALIAS</label>
+      <input type="text" id="reviewName" required placeholder="Ej. Andrea M." maxlength="80">
+      <label for="reviewText">TU OPINIÓN</label>
+      <textarea id="reviewText" required placeholder="Describe tu experiencia..." maxlength="1200"></textarea>
+      <button type="submit" class="btn btn-fill btn-block">PUBLICAR OPINIÓN</button>
+    </form>
+  </div>
+  <div class="review-list" id="reviewList"></div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="section">
+  <p class="section-label">CONTACTO</p>
+  <h2 class="section-title">Contáctanos</h2>
+  <div class="contact-grid">
+    <div class="contact-form-box">
+      <form id="contactForm">
+        <label for="cName">NOMBRE COMPLETO</label>
+        <input type="text" id="cName" required placeholder="Tu nombre" autocomplete="name">
+        <label for="cEmail">CORREO ELECTRÓNICO</label>
+        <input type="email" id="cEmail" required placeholder="correo@ejemplo.com" autocomplete="email">
+        <label for="cMsg">MENSAJE</label>
+        <textarea id="cMsg" required placeholder="Escribe tu mensaje..."></textarea>
+        <button type="submit" class="btn btn-fill btn-block">ENVIAR MENSAJE</button>
+        <p class="form-success" id="contactSuccess" role="status" hidden>Abrimos WhatsApp con tu mensaje listo para enviar. Si no se abrió, escríbenos al +57 313 634 6987.</p>
+      </form>
+    </div>
+    <div class="contact-info-box">
+      <h3>Información de Contacto</h3>
+      <p class="info-text">Estamos a tu disposición para resolver cualquier duda o consulta sobre nuestras habitaciones y servicios.</p>
+      <div class="contact-info-item">
+        <p class="label"><i class="fas fa-location-dot" aria-hidden="true"></i> DIRECCIÓN</p>
+        <p>Cra. 78A # 34-47, Laureles, Medellín, Antioquia, Colombia</p>
+      </div>
+      <div class="contact-info-item">
+        <p class="label"><i class="fas fa-phone" aria-hidden="true"></i> TELÉFONO</p>
+        <p><a href="tel:+573136346987" style="color:var(--text-muted);">+57 313 634 6987</a></p>
+      </div>
+      <div class="contact-info-item">
+        <p class="label"><i class="fas fa-envelope" aria-hidden="true"></i> EMAIL</p>
+        <p>reservas@hotelcoliving78a.com</p>
+      </div>
+      <div class="social-icons">
+        <a href="#" class="social-icon"><i class="fas fa-globe"></i></a>
+        <a href="#" class="social-icon"><i class="fas fa-share-nodes"></i></a>
+        <a href="#" class="social-icon"><i class="fas fa-camera"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <span class="footer-brand">Hotel Coliving 78A</span>
+  <div class="footer-links">
+    <a href="#">PRIVACIDAD</a>
+    <a href="#">TÉRMINOS</a>
+    <a href="#">UBICACIÓN</a>
+    <a href="https://wa.me/573136346987" target="_blank" rel="noopener">WHATSAPP</a>
+  </div>
+  <span class="footer-copy">© 2024 HOTEL COLIVING 78A · CRA. 78A # 34-47, MEDELLÍN</span>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a class="wa-float" href="https://wa.me/573136346987" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// Room data
+var rooms = [
+  {n:"Habitación Individual",img:"h1/camah1.jpg",price:"$85 - $100",a:["Wi-Fi de alta velocidad","Aire acondicionado","Escritorio de trabajo"]},
+  {n:"Habitación Doble",img:"h2/camah2.jpg",price:"$110 - $130",a:["Cama doble king","Baño privado completo","Smart TV"]},
+  {n:"Suite",img:"h3/camah3.jpg",price:"$140 - $170",a:["Sala de estar separada","Minibar incluido","Vista panorámica"]},
+  {n:"Habitación Ejecutiva",img:"h4/camah4.jpg",price:"$120 - $150",a:["Zona de trabajo premium","Wi-Fi prioritario","Servicio de café"]},
+  {n:"Suite Premium",img:"h5/camah5.jpg",price:"$160 - $200",a:["Jacuzzi privado","Terraza privada","Servicio a la habitación"]},
+  {n:"Estudio Minimalista",img:"h6/camah6.jpg",price:"$95 - $115",a:["Diseño moderno","Cocina compacta","Espacio optimizado"]},
+  {n:"Habitación Familiar",img:"h7/camah7.jpg",price:"$130 - $160",a:["Capacidad 4 personas","Camas adicionales","Zona infantil"]},
+  {n:"Loft Urbano",img:"h8/camah8.jpg",price:"$115 - $140",a:["Doble altura","Diseño industrial","Iluminación natural"]},
+  {n:"Penthouse Coliving",img:"h9/camah9.jpg",price:"$170 - $220",a:["Terraza panorámica","Sala privada","Premium amenities"]},
+  {n:"Habitación Deluxe",img:"h10/camah10.jpg",price:"$125 - $155",a:["Acabados premium","Baño de lujo","Minibar"]},
+  {n:"Suite Presidencial",img:"h11/camah11.jpg",price:"$185 - $250",a:["La más exclusiva","Sala + comedor","Servicio VIP"]},
+  {n:"Apartaestudio",img:"h12/camah12.jpg",price:"$100 - $125",a:["Cocina equipada","Ideal estadías largas","Lavadora"]},
+  {n:"Habitación Superior",img:"h13/camah13.jpg",price:"$105 - $130",a:["Espacio ampliado","Balcón privado","Closet doble"]},
+  {n:"Suite con Terraza",img:"h14/camah14.jpg",price:"$150 - $185",a:["Terraza amoblada","Vista a la ciudad","Zona BBQ"]},
+  {n:"Habitación Twin",img:"h15/camah15.jpg",price:"$110 - $135",a:["Dos camas individuales","Ideal para amigos","Baño compartido"]}
+];
+var grid = document.getElementById('roomGrid');
+rooms.forEach(function(r, i) {
+  var card = document.createElement('a');
+  card.className = 'room-card';
+  card.href = 'habitacion-' + (i+1) + '.html';
+  card.innerHTML = '<div class="room-card-img-wrap"><img class="room-card-img" src="images/habitaciones/' + r.img + '" alt="' + r.n + '" loading="lazy" decoding="async"></div>'
+    + '<div class="room-card-body"><h3>' + r.n + '</h3>'
+    + '<p class="room-card-price">' + r.price + ' / noche</p>'
+    + '<p class="room-card-amenity"><i class="fas fa-check" aria-hidden="true"></i>' + r.a[0] + '</p>'
+    + '<p class="room-card-amenity"><i class="fas fa-check" aria-hidden="true"></i>' + r.a[1] + '</p>'
+    + '<p class="room-card-amenity"><i class="fas fa-check" aria-hidden="true"></i>' + r.a[2] + '</p>'
+    + '<span class="btn btn-outline btn-block">VER DETALLES</span></div>';
+  grid.appendChild(card);
+});
+
+// Hamburger
+var ham = document.getElementById('hamburger');
+var mob = document.getElementById('mobileMenu');
+ham.addEventListener('click', function() {
+  var open = mob.classList.toggle('active');
+  ham.setAttribute('aria-expanded', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+function closeMobile() {
+  mob.classList.remove('active');
+  ham.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+}
+
+// Carousel auto-scroll: pauses while the user interacts, respects reduced motion
+var track = document.getElementById('carouselTrack');
+var carouselPaused = false;
+var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+track.addEventListener('mouseenter', function() { carouselPaused = true; });
+track.addEventListener('mouseleave', function() { carouselPaused = false; });
+track.addEventListener('touchstart', function() { carouselPaused = true; }, { passive: true });
+track.addEventListener('touchend', function() { carouselPaused = false; }, { passive: true });
+setInterval(function() {
+  if (carouselPaused || reducedMotion.matches) return;
+  if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 10) {
+    track.scrollLeft = 0;
+  } else {
+    track.scrollBy({ left: 360, behavior: 'smooth' });
+  }
+}, 4000);
+
+// Lightbox
+var lb = document.getElementById('lightbox');
+var lbImg = document.getElementById('lightboxImg');
+document.querySelectorAll('.carousel-item img').forEach(function(img) {
+  img.addEventListener('click', function() {
+    lbImg.src = this.src;
+    lb.classList.add('active');
+  });
+});
+lb.addEventListener('click', function() { lb.classList.remove('active'); });
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') lb.classList.remove('active'); });
+
+// Reviews
+var STORAGE_KEY = "hotel-coliving-78a-reviews";
+var reviewList = document.getElementById('reviewList');
+var reviewForm = document.getElementById('reviewForm');
+var toggleBtn = document.getElementById('toggleReviewBtn');
+var formWrap = document.getElementById('reviewFormWrap');
+
+toggleBtn.addEventListener('click', function() { formWrap.classList.toggle('active'); });
+
+function loadReviews() { try { var r = localStorage.getItem(STORAGE_KEY); return r ? JSON.parse(r) : []; } catch(e) { return []; } }
+function saveReviews(items) { localStorage.setItem(STORAGE_KEY, JSON.stringify(items)); }
+function renderReviews() {
+  var items = loadReviews();
+  reviewList.innerHTML = '';
+  if (!items.length) { reviewList.innerHTML = '<p style="color:var(--text-muted);text-align:center;">Aún no hay opiniones publicadas desde este navegador.</p>'; return; }
+  items.slice().reverse().forEach(function(item) {
+    var art = document.createElement('article');
+    var meta = document.createElement('p');
+    meta.className = 'review-meta';
+    meta.textContent = item.name + ' · ' + item.date;
+    var body = document.createElement('p');
+    body.style.color = 'var(--text-primary)';
+    body.style.lineHeight = '1.75';
+    body.textContent = item.text;
+    art.appendChild(meta);
+    art.appendChild(body);
+    reviewList.appendChild(art);
+  });
+}
+reviewForm.addEventListener('submit', function(e) {
+  e.preventDefault();
+  var n = document.getElementById('reviewName'), t = document.getElementById('reviewText');
+  var name = (n.value||'').trim(), text = (t.value||'').trim();
+  if (!name || !text) return;
+  var items = loadReviews();
+  items.push({ name: name, text: text, date: new Date().toLocaleDateString('es-CO',{year:'numeric',month:'short',day:'numeric'}), ts: Date.now() });
+  saveReviews(items);
+  n.value = ''; t.value = '';
+  renderReviews();
+});
+renderReviews();
+
+// Contact form
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var name = document.getElementById('cName').value.trim();
+  var email = document.getElementById('cEmail').value.trim();
+  var msg = document.getElementById('cMsg').value.trim();
+  var text = 'Hola Hotel Coliving 78A, soy ' + name + ' (' + email + '). ' + msg;
+  window.open('https://wa.me/573136346987?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  document.getElementById('contactSuccess').hidden = false;
+  this.reset();
+});
+</script>
+</body>
+</html>
